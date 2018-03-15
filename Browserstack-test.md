@@ -1,4 +1,4 @@
-`package training;
+package training;
 
 import java.net.MalformedURLException;
 import java.net.URL;
@@ -56,4 +56,3 @@ public class GridTest {
 	    LOG.info(driver.getTitle());
 	}
 }
-`
