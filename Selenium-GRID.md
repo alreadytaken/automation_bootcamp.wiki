@@ -1,4 +1,4 @@
-Documentación sobre GRID: https://www.seleniumhq.org/docs/07_selenium_grid.jsp
+Documentación sobre GRID: https://github.com/SeleniumHQ/selenium/wiki/Grid2
 
 Cómo lanzar un Hub (Server) y un nodo?
 
